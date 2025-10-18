@@ -536,7 +536,7 @@ Contributors who make significant impacts will be:
 - **Bug Reports**: GitHub Issues
 - **Feature Requests**: GitHub Issues with `enhancement` label
 - **Development Chat**: Discord/Slack (link in README)
-- **Email**: maintainers@documentation-agent.dev
+- **Email**: vinaysiddha19@gmail.com
 
 ### Mentorship Program
 
