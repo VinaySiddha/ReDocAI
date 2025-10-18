@@ -1,0 +1,366 @@
+{
+  "page": 1,
+  "image": "outputs\\7be92f37-feaa-4cb4-a093-79d207b5f258\\page_1.png",
+  "layout": [
+    {
+      "type": "paragraph",
+      "bbox": [
+        490,
+        105,
+        544,
+        127
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1345,
+        174,
+        172,
+        54
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        174,
+        291,
+        56
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1097,
+        175,
+        186,
+        53
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1300,
+        185,
+        40,
+        40
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1051,
+        185,
+        41,
+        40
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        445,
+        185,
+        40,
+        40
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        253,
+        1381,
+        230
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        498,
+        1381,
+        353
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1359,
+        677,
+        156,
+        50
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1201,
+        677,
+        148,
+        50
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1359,
+        758,
+        156,
+        50
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1194,
+        758,
+        155,
+        50
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        866,
+        1381,
+        201
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        152,
+        1069,
+        1300,
+        215
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        1300,
+        1381,
+        823
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        808,
+        2268,
+        38,
+        48
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "text": "SAKETH @ sakethnarkidimillil234@gmail.com",
+      "bbox": [
+        490,
+        105,
+        544,
+        127
+      ],
+      "conf": 62.666666666666664,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. SAKETH @ sakethnarkidimillil234@gmail.com"
+    },
+    {
+      "text": "© GitHub",
+      "bbox": [
+        1345,
+        174,
+        172,
+        54
+      ],
+      "conf": 95.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. © GitHub"
+    },
+    {
+      "text": "oJ +91 8555883949",
+      "bbox": [
+        136,
+        174,
+        291,
+        56
+      ],
+      "conf": 79.66666666666667,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. oJ +91 8555883949"
+    },
+    {
+      "text": "f LinkedIn",
+      "bbox": [
+        1097,
+        175,
+        186,
+        53
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. f LinkedIn"
+    },
+    {
+      "text": "",
+      "bbox": [
+        1300,
+        185,
+        40,
+        40
+      ],
+      "conf": -1.0,
+      "role": "paragraph",
+      "new_text": ""
+    },
+    {
+      "text": "",
+      "bbox": [
+        1051,
+        185,
+        41,
+        40
+      ],
+      "conf": -1.0,
+      "role": "paragraph",
+      "new_text": ""
+    },
+    {
+      "text": "",
+      "bbox": [
+        445,
+        185,
+        40,
+        40
+      ],
+      "conf": -1.0,
+      "role": "paragraph",
+      "new_text": ""
+    },
+    {
+      "text": "Career Objective Pre-final year Computer Science student (graduating 2026) with proven expertise in distributed systems, Java, and AI. Passionate about building scalable, customer-centric solutions and eager to contribute inorder to solve real world problems and projecta .Solved 700+ DSA problems, demonstrating strong problem-solving abilities.",
+      "bbox": [
+        136,
+        253,
+        1381,
+        230
+      ],
+      "conf": 95.46666666666667,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Career Objective Pre-final year Computer Science student (graduating 2026) with proven expertise in distributed systems, Java, and AI. Passionate about building scalable, customer-centric solutions and eager to contribute inorder to solve real world problems and projecta .Solved 700+ DSA problems, demonstrating strong problem-solving abilities."
+    },
+    {
+      "text": "Education Sri Vasavi Engineering College Nov 2022 — Present B.TECH in Computer Science and Engineering with Artificial Intelligence CGPA: 9.15 / 10.0 Sri Chaitanya Junior College Jun 2020 — Mar 2022 Percentage: 95% Infant Jesus E.M High School Mar 2019 — Mar 2020 Percentage: 97.5%",
+      "bbox": [
+        136,
+        498,
+        1381,
+        353
+      ],
+      "conf": 93.15217391304348,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Education Sri Vasavi Engineering College Nov 2022 — Present B.TECH in Computer Science and Engineering with Artificial Intelligence CGPA: 9.15 / 10.0 Sri Chaitanya Junior College Jun 2020 — Mar 2022 Percentage: 95% Infant Jesus E.M High School Mar 2019 — Mar 2020 Percentage: 97.5%"
+    },
+    {
+      "text": "Mar 2022",
+      "bbox": [
+        1359,
+        677,
+        156,
+        50
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Mar 2022"
+    },
+    {
+      "text": "Jun 2020",
+      "bbox": [
+        1201,
+        677,
+        148,
+        50
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Jun 2020"
+    },
+    {
+      "text": "Mar 2020",
+      "bbox": [
+        1359,
+        758,
+        156,
+        50
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Mar 2020"
+    },
+    {
+      "text": "Mar 2019",
+      "bbox": [
+        1194,
+        758,
+        155,
+        50
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Mar 2019"
+    },
+    {
+      "text": "Skills Languages: Java, Python, C, JavaScript, HTML, CSS, SQL Core Concepts: Data Structures & Algorithms, System Design, Object-Oriented Design, Computer Networks",
+      "bbox": [
+        136,
+        866,
+        1381,
+        201
+      ],
+      "conf": 95.22727272727273,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Skills Languages: Java, Python, C, JavaScript, HTML, CSS, SQL Core Concepts: Data Structures & Algorithms, System Design, Object-Oriented Design, Computer Networks"
+    },
+    {
+      "text": "Frameworks: React.js, FastAPI, Flask, Django Databases & Distributed Systems: MongoDB, SQL, Query Optimization, P2P Networking Developer & AI Tools: Git, GitHub, Docker, VSCode, Ollama Domains: Artificial Intelligence, Machine Learning, Deep Learning, RAG Systems",
+      "bbox": [
+        152,
+        1069,
+        1300,
+        215
+      ],
+      "conf": 93.96969696969697,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Frameworks: React.js, FastAPI, Flask, Django Databases & Distributed Systems: MongoDB, SQL, Query Optimization, P2P Networking Developer & AI Tools: Git, GitHub, Docker, VSCode, Ollama Domains: Artificial Intelligence, Machine Learning, Deep Learning, RAG Systems"
+    },
+    {
+      "text": "Projects Sentinel Store — AI Based Decentralized Storage System Engineered a decentralized file-sharing sys em from scratcl 1 to ensure user data sovereignty, achieving high fault tolerance and redundancy through a custom Distributed Hash Table (DHT) and Shamir’s Secret Sharing. Implemented client-side, end-to-end encry otion using pub! ic-private key exchange, guaranteeing that only the intended recipient can decrypt and access shared files. Designed and built a lightweight, resilient key-value store over HTTP for shard lookup, eliminating reliance on pre-built P2P libraries like IPFS and demons rating deep system-level understanding. Technologies: React, FastAPI, Docker, Python, Mongo. Smart Productivity Platform Built a full-stack productivity platform in an AI assistant (Ollama/Phi-3) to stream DB Atlas, Shamir’s Secret Sharing, JWT. egrating features from Notion and Todoist, enhanced with ine task management and boost user efficiency. Engineered a secure and scalable backend with RESTful APIs using JWT for authentication, ensuring robust client-server communication with comprehensive error handling and asynchronous operations. Developed dynamic front-end modules for To-Do lists, notes, and progress tracking with interactive charts, providing users with a seamless and responsive interface. Technologies: React, Python, Flask, Ollama, JWT, REST APIs.",
+      "bbox": [
+        136,
+        1300,
+        1381,
+        823
+      ],
+      "conf": 94.54255319148936,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Projects Sentinel Store — AI Based Decentralized Storage System Engineered a decentralized file-sharing sys em from scratcl 1 to ensure user data sovereignty, achieving high fault tolerance and redundancy through a custom Distributed Hash Table (DHT) and Shamir’s Secret Sharing. Implemented client-side, end-to-end encry otion using pub! ic-private key exchange, guaranteeing that only the intended recipient can decrypt and access shared files. Designed and built a lightweight, resilient key-value store over HTTP for shard lookup, eliminating reliance on pre-built P2P libraries like IPFS and demons rating deep system-level understanding. Technologies: React, FastAPI, Docker, Python, Mongo. Smart Productivity Platform Built a full-stack productivity platform in an AI assistant (Ollama/Phi-3) to stream DB Atlas, Shamir’s Secret Sharing, JWT. egrating features from Notion and Todoist, enhanced with ine task management and boost user efficiency. Engineered a secure and scalable backend with RESTful APIs using JWT for authentication, ensuring robust client-server communication with comprehensive error handling and asynchronous operations. Developed dynamic front-end modules for To-Do lists, notes, and progress tracking with interactive charts, providing users with a seamless and responsive interface. Technologies: React, Python, Flask, Ollama, JWT, REST APIs."
+    },
+    {
+      "text": "",
+      "bbox": [
+        808,
+        2268,
+        38,
+        48
+      ],
+      "conf": -1.0,
+      "role": "paragraph",
+      "new_text": ""
+    }
+  ],
+  "generated_images": []
+}

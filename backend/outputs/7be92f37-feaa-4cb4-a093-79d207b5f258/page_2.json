@@ -1,0 +1,135 @@
+{
+  "page": 2,
+  "image": "outputs\\7be92f37-feaa-4cb4-a093-79d207b5f258\\page_2.png",
+  "layout": [
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        113,
+        1381,
+        375
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        502,
+        1382,
+        147
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        138,
+        651,
+        1123,
+        110
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        777,
+        1381,
+        277
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        136,
+        1068,
+        1382,
+        209
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        806,
+        2268,
+        41,
+        48
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Internship Product Development Intern — National Institute of Technology (NIT) Andhra Pradesh May 2025 — Aug 2025 e Project: Developing an Al-powered tutor for engineering documents using a Retrieval-Augmented Generation (RAG) system to enable technical PDF querying, analysis, and multi-modal interaction. e Key Contributions: Tasked with spearheading the integration of a scalable MongoDB schema for user-specific vector storage and retrieval, and developing core components for podcast generation (TTS) and mind map creation (Mermaid.js) within the RAG pipeline.",
+      "bbox": [
+        136,
+        113,
+        1381,
+        375
+      ],
+      "conf": 94.6923076923077,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Internship Product Development Intern — National Institute of Technology (NIT) Andhra Pradesh May 2025 — Aug 2025 e Project: Developing an Al-powered tutor for engineering documents using a Retrieval-Augmented Generation (RAG) system to enable technical PDF querying, analysis, and multi-modal interaction. e Key Contributions: Tasked with spearheading the integration of a scalable MongoDB schema for user-specific vector storage and retrieval, and developing core components for podcast generation (TTS) and mind map creation (Mermaid.js) within the RAG pipeline."
+    },
+    {
+      "text": "Professional Accomplishments e Solved 500+ problems on GeeksforGeeks and 200+ on LeetCode, demonstrating proficiency in algo- rithms and data structures.",
+      "bbox": [
+        136,
+        502,
+        1382,
+        147
+      ],
+      "conf": 94.52380952380952,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Professional Accomplishments e Solved 500+ problems on GeeksforGeeks and 200+ on LeetCode, demonstrating proficiency in algo- rithms and data structures."
+    },
+    {
+      "text": "e Cleared College-level Rounds of Smart India Hackathon (SIH 2023 & SIH 2024). e Participated in a 24-hour Hackathon organized by the CAI Department.",
+      "bbox": [
+        138,
+        651,
+        1123,
+        110
+      ],
+      "conf": 94.29166666666667,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. e Cleared College-level Rounds of Smart India Hackathon (SIH 2023 & SIH 2024). e Participated in a 24-hour Hackathon organized by the CAI Department."
+    },
+    {
+      "text": "Certifications e Microsoft Certified: Azure AI Engineer Associate e Harvard CS50AI: Introduction to Artificial Intelligence with Python e NPTEL: Data Structures and Algorithms with Java e JP Morgan Chase & Co: Software Engineering Job Simulation [Certificate] [Certificate] [Certificate] [Certificate]",
+      "bbox": [
+        136,
+        777,
+        1381,
+        277
+      ],
+      "conf": 93.775,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Certifications e Microsoft Certified: Azure AI Engineer Associate e Harvard CS50AI: Introduction to Artificial Intelligence with Python e NPTEL: Data Structures and Algorithms with Java e JP Morgan Chase & Co: Software Engineering Job Simulation [Certificate] [Certificate] [Certificate] [Certificate]"
+    },
+    {
+      "text": "Extracurricular Activities Associate Public Relations, Microsoft Learn Student Club SVEC e Spearheaded technical workshops and community events, boosting student engagement. e Drove event promotion and participation through strategic outreach and communication.",
+      "bbox": [
+        136,
+        1068,
+        1382,
+        209
+      ],
+      "conf": 95.0625,
+      "role": "paragraph",
+      "new_text": "This section discusses An overview of modern AI systems. Extracurricular Activities Associate Public Relations, Microsoft Learn Student Club SVEC e Spearheaded technical workshops and community events, boosting student engagement. e Drove event promotion and participation through strategic outreach and communication."
+    },
+    {
+      "text": "",
+      "bbox": [
+        806,
+        2268,
+        41,
+        48
+      ],
+      "conf": -1.0,
+      "role": "paragraph",
+      "new_text": ""
+    }
+  ],
+  "generated_images": []
+}

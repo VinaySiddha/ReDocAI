@@ -1,0 +1,303 @@
+{
+  "page": 1,
+  "image": "outputs\\be71f132-86f7-44cf-88fe-b13cde5256ff\\page_1.png",
+  "layout": [
+    {
+      "type": "paragraph",
+      "bbox": [
+        370,
+        62,
+        910,
+        169
+      ]
+    },
+    {
+      "type": "heading",
+      "bbox": [
+        71,
+        93,
+        153,
+        198
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        1435,
+        112,
+        166,
+        170
+      ]
+    },
+    {
+      "type": "heading",
+      "bbox": [
+        357,
+        232,
+        935,
+        55
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        0,
+        292,
+        1653,
+        421
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        578,
+        361,
+        414,
+        138
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        46,
+        585,
+        459,
+        95
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        579,
+        707,
+        225,
+        99
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        0,
+        707,
+        1653,
+        474
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        343,
+        708,
+        119,
+        98
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        45,
+        1204,
+        536,
+        285
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        42,
+        1216,
+        1570,
+        763
+      ]
+    },
+    {
+      "type": "paragraph",
+      "bbox": [
+        42,
+        2023,
+        743,
+        96
+      ]
+    },
+    {
+      "type": "heading",
+      "bbox": [
+        0,
+        2133,
+        1653,
+        78
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "text": "Application Form GRADUATE APTITUDE TEST IN ENGINEERING 2026 aaah Taran afsararar wen 2026",
+      "bbox": [
+        370,
+        62,
+        910,
+        169
+      ],
+      "conf": 81.83333333333333,
+      "role": "paragraph",
+      "new_text": "Enhanced content: Application Form GRADUATE APTITUDE TEST IN ENGINEERING 2026 aaah Taran afsararar wen 2026"
+    },
+    {
+      "text": "GATE 2026 IT GUWAHATI",
+      "bbox": [
+        71,
+        93,
+        153,
+        198
+      ],
+      "conf": 87.5,
+      "role": "heading",
+      "new_text": "Rewritten: GATE 2026 IT GUWAHATI"
+    },
+    {
+      "text": "",
+      "bbox": [
+        1435,
+        112,
+        166,
+        170
+      ],
+      "conf": 95.0,
+      "role": "paragraph",
+      "new_text": ""
+    },
+    {
+      "text": "Organizing Institute : INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI",
+      "bbox": [
+        357,
+        232,
+        935,
+        55
+      ],
+      "conf": 94.375,
+      "role": "heading",
+      "new_text": "Rewritten: Organizing Institute : INDIAN INSTITUTE OF TECHNOLOGY GUWAHATI"
+    },
+    {
+      "text": "Zone/Scrutiny Code 6EW G476P22 (Enrollment ID) SIDDHA VINAY KUMAR (Full Name of the Applicant) G476P22 S° Vienany Kuna",
+      "bbox": [
+        0,
+        292,
+        1653,
+        421
+      ],
+      "conf": 82.75,
+      "role": "paragraph",
+      "new_text": "Enhanced content: Zone/Scrutiny Code 6EW G476P22 (Enrollment ID) SIDDHA VINAY KUMAR (Full Name of the Applicant) G476P22 S° Vienany Kuna"
+    },
+    {
+      "text": "G476P22",
+      "bbox": [
+        578,
+        361,
+        414,
+        138
+      ],
+      "conf": 94.5,
+      "role": "paragraph",
+      "new_text": "Enhanced content: G476P22"
+    },
+    {
+      "text": "SIDDHA VINAY KUMAR (Full Name of the Applicant)",
+      "bbox": [
+        46,
+        585,
+        459,
+        95
+      ],
+      "conf": 94.875,
+      "role": "heading",
+      "new_text": "Rewritten: SIDDHA VINAY KUMAR (Full Name of the Applicant)"
+    },
+    {
+      "text": "GEN-EWS (Category)",
+      "bbox": [
+        579,
+        707,
+        225,
+        99
+      ],
+      "conf": 94.0,
+      "role": "heading",
+      "new_text": "Rewritten: GEN-EWS (Category)"
+    },
+    {
+      "text": "15 Sep 2005 Male GEN-EWS (D.O.B) (Gender) (Category) Indian +91-9000157995 National (Parent/Guardian's Mobile Number) Communication Address Road No 3, Dwaraka Nagar Colony, Kadakatla Tadepalligudem.,West godavari Andhra Pradesh 534101 +91-9849372827 (Mobile No.) vinaysiddha1 9@gmail.com SIDDHA SREENIVASU (Parent/Guardian's Name) GATE Exam Details GATE Paper Code DA (Data Science and Artificial Intelligence)",
+      "bbox": [
+        0,
+        707,
+        1653,
+        474
+      ],
+      "conf": 91.47058823529412,
+      "role": "paragraph",
+      "new_text": "Enhanced content: 15 Sep 2005 Male GEN-EWS (D.O.B) (Gender) (Category) Indian +91-9000157995 National (Parent/Guardian's Mobile Number) Communication Address Road No 3, Dwaraka Nagar Colony, Kadakatla Tadepalligudem.,West godavari Andhra Pradesh 534101 +91-9849372827 (Mobile No.) vinaysiddha1 9@gmail.com SIDDHA SREENIVASU (Parent/Guardian's Name) GATE Exam Details GATE Paper Code DA (Data Science and Artificial Intelligence)"
+    },
+    {
+      "text": "Male (Gender)",
+      "bbox": [
+        343,
+        708,
+        119,
+        98
+      ],
+      "conf": 96.0,
+      "role": "paragraph",
+      "new_text": "Enhanced content: Male (Gender)"
+    },
+    {
+      "text": "Qualification Details B. Tech. Artificial Intelligence Graduated: No; Year of Graduation: 2026 SRI VASAVI ENGINEERING COLLEGE Tadepalligudem.,West godavari Andhra Pradesh 534101",
+      "bbox": [
+        45,
+        1204,
+        536,
+        285
+      ],
+      "conf": 94.61904761904762,
+      "role": "paragraph",
+      "new_text": "Enhanced content: Qualification Details B. Tech. Artificial Intelligence Graduated: No; Year of Graduation: 2026 SRI VASAVI ENGINEERING COLLEGE Tadepalligudem.,West godavari Andhra Pradesh 534101"
+    },
+    {
+      "text": "Qualification Details Exam City 1 : Tadepalligudem (AP) B. Tech. Exam City 2 : Bhimavaram (AP) Artificial Intelligence . Exam City 3 : Rajamahendravaram (Rajahmundry) Graduated: No; Year of Graduation: 2026 (AP) SRI VASAVI ENGINEERING COLLEGE Zonal GATE Office Contact Tadepalligudem.,West godavari GATE Office Andhra Pradesh 534101 Indian Institute of Technology Kharagpur Kharagpur 721302 gateonline@adm.iitkgp.ac.in, 03222-282091 DECLARATION | confirm that | fulfil the eligibility criteria to appear for the Graduate Aptitude Test in Engineering (GATE 2026) examination. | have read the Information Brochure and filled up the GATE 2026 Application Form myself. | agree to strictly comply with the code of conduct for GATE 2026 examination as detailed in the Information Brochure. | confirm that the information provided by me in this form is correct. | also confirm that | am NOT filling more than one Application Form for myself. If any of the information provided by me is found to be incorrect later, | understand that my candidature for GATE 2026 may be cancelled, before, during, or after the examination, including the time after generation of my GATE 2026 Score Card. Further, | understand that | may be liable for legal action for providing false information. GATE 2026 Examination Body’s decision will be final and legally binding on me. | also understand that GATE is NOT an admission ensuring examination, and qualifying in GATE examination does NOT guarantee admission, scholarship, or a job. GATE 2026 Examination Body shall NOT be liable for any legal obligations arising out of this matter. | am aware that the data provided by me during the application process as well as my GATE results may be shared for admission or recruitment purposes.",
+      "bbox": [
+        42,
+        1216,
+        1570,
+        763
+      ],
+      "conf": 94.72302158273381,
+      "role": "paragraph",
+      "new_text": "Enhanced content: Qualification Details Exam City 1 : Tadepalligudem (AP) B. Tech. Exam City 2 : Bhimavaram (AP) Artificial Intelligence . Exam City 3 : Rajamahendravaram (Rajahmundry) Graduated: No; Year of Graduation: 2026 (AP) SRI VASAVI ENGINEERING COLLEGE Zonal GATE Office Contact Tadepalligudem.,West godavari GATE Office Andhra Pradesh 534101 Indian Institute of Technology Kharagpur Kharagpur 721302 gateonline@adm.iitkgp.ac.in, 03222-282091 DECLARATION | confirm that | fulfil the eligibility criteria to appear for the Graduate Aptitude Test in Engineering (GATE 2026) examination. | have read the Information Brochure and filled up the GATE 2026 Application Form myself. | agree to strictly comply with the code of conduct for GATE 2026 examination as detailed in the Information Brochure. | confirm that the information provided by me in this form is correct. | also confirm that | am NOT filling more than one Application Form for myself. If any of the information provided by me is found to be incorrect later, | understand that my candidature for GATE 2026 may be cancelled, before, during, or after the examination, including the time after generation of my GATE 2026 Score Card. Further, | understand that | may be liable for legal action for providing false information. GATE 2026 Examination Body’s decision will be final and legally binding on me. | also understand that GATE is NOT an admission ensuring examination, and qualifying in GATE examination does NOT guarantee admission, scholarship, or a job. GATE 2026 Examination Body shall NOT be liable for any legal obligations arising out of this matter. | am aware that the data provided by me during the application process as well as my GATE results may be shared for admission or recruitment purposes."
+    },
+    {
+      "text": "e-Signature : null Digital Fingerprint : cee92cc1c555dd£73dda903301ff0d4c",
+      "bbox": [
+        42,
+        2023,
+        743,
+        96
+      ],
+      "conf": 85.71428571428571,
+      "role": "paragraph",
+      "new_text": "Enhanced content: e-Signature : null Digital Fingerprint : cee92cc1c555dd£73dda903301ff0d4c"
+    },
+    {
+      "text": "PROVISIONAL APPLICATION SUBJECT TO PAYMENT",
+      "bbox": [
+        0,
+        2133,
+        1653,
+        78
+      ],
+      "conf": 96.0,
+      "role": "heading",
+      "new_text": "Rewritten: PROVISIONAL APPLICATION SUBJECT TO PAYMENT"
+    }
+  ],
+  "generated_images": []
+}

@@ -1,0 +1,33 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
+python-dotenv
+
+# OCR / image
+pytesseract
+opencv-python-headless
+pillow
+PyMuPDF
+
+# layout / detection (optional heavy)
+layoutparser
+torch
+transformers
+sentencepiece
+
+# PDF & rendering
+reportlab
+python-docx
+camelot-py[cv]
+
+# LLM & images
+openai
+diffusers
+accelerate
+safetensors
+
+# utils
+numpy
+pandas
